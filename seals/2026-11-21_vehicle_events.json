@@ -1,7 +1,7 @@
 {
  "covers_day": "2026-11-21",
  "table": "vehicle_events",
- "row_count": 661,
- "digest": "0ce2a58860c8e9d8ba2576fc211d4e678ca9fa57ef4172b045a0e3bc1e5261a2",
- "sealed_at": "2026-11-23T14:33:53.548046+00:00"
+ "row_count": 64,
+ "digest": "960d686f8f4a781d5b844c891580e3416eb3cdcad4f927120fe07036169ee2d9",
+ "sealed_at": "2026-12-21T11:45:36.754861+00:00"
 }
