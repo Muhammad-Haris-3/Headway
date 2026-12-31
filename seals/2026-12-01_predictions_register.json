@@ -1,7 +1,7 @@
 {
  "covers_day": "2026-12-01",
  "table": "predictions_register",
- "row_count": 9195,
- "digest": "89a1b907b0d06d277e4d35f423f3954b0e1ba62bfc931932c83e1948179a547a",
- "sealed_at": "2026-12-03T03:46:30.250024+00:00"
+ "row_count": 445,
+ "digest": "f555f7c7e25be56c8e5f890506e3b192f7b264a1934bccc06643112fd5bbbd58",
+ "sealed_at": "2026-12-31T12:16:13.236912+00:00"
 }
